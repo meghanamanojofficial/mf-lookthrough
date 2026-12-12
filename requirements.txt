@@ -1,0 +1,10 @@
+pandas
+numpy
+scipy
+openpyxl
+jinja2
+matplotlib
+requests
+yfinance
+anthropic
+pytest
