@@ -13,17 +13,28 @@ portfolio.json:
 """
 import argparse
 import json
-
+import os
+import shutil
+import subprocess
+import webbrowser
 import pandas as pd
 
 from mflt import demo, loaders, report
 
+def open_report(path: str) -> None:
+    path = os.path.abspath(path)
+    if shutil.which("wslpath"):  # running inside WSL: use the Windows browser
+        win = subprocess.check_output(["wslpath", "-w", path], text=True).strip()
+        subprocess.run(["explorer.exe", win], check=False)
+    else:
+        webbrowser.open("file://" + path)
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--demo", action="store_true")
     ap.add_argument("--config")
     ap.add_argument("--out", default="out")
+    ap.add_argument("--no-open", action="store_true", help="don't open the report in a browser")
     a = ap.parse_args()
 
     if a.demo:
@@ -45,6 +56,8 @@ def main():
     res = report.run(holdings, amounts, navs, bench, monthly, a.out, start=start, bench_label=label)
     print(res["notes"])
     print(f"\nWrote {a.out}/lookthrough_report.xlsx and .html")
+    if not a.no_open:
+        open_report(os.path.join(a.out, "lookthrough_report.html"))
 
 
 if __name__ == "__main__":
