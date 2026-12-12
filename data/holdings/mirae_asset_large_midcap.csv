@@ -1,0 +1,84 @@
+fund,isin,stock,sector,mcap,weight,industry
+Mirae Asset Large & Midcap,INE040A01034,HDFC Bank,Financial Services,Large,7.3019,Banks
+Mirae Asset Large & Midcap,INE090A01021,ICICI Bank,Financial Services,Large,4.3125,Banks
+Mirae Asset Large & Midcap,INE947Q01028,Laurus Labs,Healthcare,Mid,3.9313,Pharmaceuticals & Biotechnology
+Mirae Asset Large & Midcap,INE238A01034,Axis Bank,Financial Services,Large,3.5512,Banks
+Mirae Asset Large & Midcap,INE062A01020,State Bank of India,Financial Services,Large,3.2643,Banks
+Mirae Asset Large & Midcap,INE002A01018,Reliance Industries,Oil Gas & Consumable Fuels,Large,3.0799,Petroleum Products
+Mirae Asset Large & Midcap,INE397D01024,Bharti Airtel,Telecommunication,Large,2.4072,Telecom - Services
+Mirae Asset Large & Midcap,INE123W01016,SBI Life Insurance Company,Financial Services,Large,2.0694,Insurance
+Mirae Asset Large & Midcap,INE148O01028,Delhivery,Services,Small,2.0342,Transport Services
+Mirae Asset Large & Midcap,INE158A01026,Hero MotoCorp,Automobile and Auto Components,Mid,2.0303,Automobiles
+Mirae Asset Large & Midcap,INE038A01020,Hindalco Industries,Metals & Mining,Large,1.9974,Non - Ferrous Metals
+Mirae Asset Large & Midcap,INE114A01011,Steel Authority of India,Metals & Mining,Mid,1.8209,Ferrous Metals
+Mirae Asset Large & Midcap,INE018A01030,Larsen & Toubro,Construction,Large,1.7762,Construction
+Mirae Asset Large & Midcap,INE410P01011,Narayana Hrudayalaya,Healthcare,Mid,1.7656,Healthcare Services
+Mirae Asset Large & Midcap,INE326A01037,Lupin,Healthcare,Mid,1.7539,Pharmaceuticals & Biotechnology
+Mirae Asset Large & Midcap,INE811K01011,Prestige Estates Projects,Realty,Mid,1.705,Realty
+Mirae Asset Large & Midcap,INE262H01021,Persistent Systems,Information Technology,Mid,1.6205,IT - Software
+Mirae Asset Large & Midcap,INE361B01024,Divi's Laboratories,Healthcare,Large,1.5669,Pharmaceuticals & Biotechnology
+Mirae Asset Large & Midcap,INE758T01015,Eternal,Consumer Services,Large,1.5028,Retailing
+Mirae Asset Large & Midcap,INE151A01013,Tata Communications,Telecommunication,Mid,1.4932,Telecom - Services
+Mirae Asset Large & Midcap,INE417T01026,PB Fintech,Financial Services,Mid,1.4501,Financial Technology (Fintech)
+Mirae Asset Large & Midcap,INE935N01020,Dixon Technologies (India),Consumer Durables,Mid,1.4354,Consumer Durables
+Mirae Asset Large & Midcap,INE756I01012,HDB Financial Services,Financial Services,Mid,1.4233,Finance
+Mirae Asset Large & Midcap,INE009A01021,Infosys,Information Technology,Large,1.3504,IT - Software
+Mirae Asset Large & Midcap,INE467B01029,Tata Consultancy Services,Information Technology,Large,1.347,IT - Software
+Mirae Asset Large & Midcap,INE095A01012,IndusInd Bank,Financial Services,Mid,1.3431,Banks
+Mirae Asset Large & Midcap,INE0HOQ01053,Billionbrains Garage Ventures,Financial Services,Mid,1.3324,Capital Markets
+Mirae Asset Large & Midcap,INE044A01036,Sun Pharmaceutical Industries,Healthcare,Large,1.2922,Pharmaceuticals & Biotechnology
+Mirae Asset Large & Midcap,INE154A01025,ITC,Fast Moving Consumer Goods,Large,1.2612,Diversified FMCG
+Mirae Asset Large & Midcap,INE388Y01029,FSN E-Commerce Ventures,Consumer Services,Mid,1.215,Retailing
+Mirae Asset Large & Midcap,INE1CDF01017,Vedanta Aluminium Metal,Metals & Mining,Large,1.1914,Non - Ferrous Metals
+Mirae Asset Large & Midcap,INE101A01026,Mahindra & Mahindra,Automobile and Auto Components,Large,1.1573,Automobiles
+Mirae Asset Large & Midcap,INE102D01028,Godrej Consumer Products,Fast Moving Consumer Goods,Large,1.1437,Personal Products
+Mirae Asset Large & Midcap,INE465A01025,Bharat Forge,Automobile and Auto Components,Mid,1.1386,Auto Components
+Mirae Asset Large & Midcap,INE482A01020,Ceat,Automobile and Auto Components,Small,1.1369,Auto Components
+Mirae Asset Large & Midcap,INE00R701025,Dalmia Bharat,Construction Materials,Mid,1.0945,Cement & Cement Products
+Mirae Asset Large & Midcap,INE237A01036,Kotak Mahindra Bank,Financial Services,Large,1.0863,Banks
+Mirae Asset Large & Midcap,INE585B01010,Maruti Suzuki India,Automobile and Auto Components,Large,1.0697,Automobiles
+Mirae Asset Large & Midcap,INE498L01015,L&T Finance,Financial Services,Mid,1.0561,Finance
+Mirae Asset Large & Midcap,INE749A01030,Jindal Steel,Metals & Mining,Large,1.0003,Ferrous Metals
+Mirae Asset Large & Midcap,INE956O01016,Lenskart Solutions,Consumer Services,Mid,0.9917,Retailing
+Mirae Asset Large & Midcap,INE647A01010,SRF,Chemicals,Mid,0.9749,Chemicals & Petrochemicals
+Mirae Asset Large & Midcap,INE982J01020,One 97 Communications,Financial Services,Mid,0.9292,Financial Technology (Fintech)
+Mirae Asset Large & Midcap,INE298A01020,Cummins India,Capital Goods,Large,0.9263,Industrial Products
+Mirae Asset Large & Midcap,INE299U01018,Crompton Greaves Consumer Electricals,Consumer Durables,Small,0.921,Consumer Durables
+Mirae Asset Large & Midcap,INE646L01027,InterGlobe Aviation,Services,Large,0.9071,Transport Services
+Mirae Asset Large & Midcap,INE263A01024,Bharat Electronics,Capital Goods,Large,0.8739,Aerospace & Defense
+Mirae Asset Large & Midcap,INE03JT01014,GO Digit General Insurance,Financial Services,Small,0.8703,Insurance
+Mirae Asset Large & Midcap,INE459N01021,Manipal Health Enterprises,Healthcare,Small,0.835,Healthcare Services
+Mirae Asset Large & Midcap,INE138Y01010,Kfin Technologies,Financial Services,Small,0.8053,Capital Markets
+Mirae Asset Large & Midcap,INE733E01010,NTPC,Power,Large,0.8025,Power
+Mirae Asset Large & Midcap,INE00H001014,Swiggy,Consumer Services,Mid,0.7755,Retailing
+Mirae Asset Large & Midcap,INE245A01021,Tata Power Co.,Power,Large,0.7647,Power
+Mirae Asset Large & Midcap,INE111A01025,Container Corporation of India,Services,Mid,0.7536,Transport Services
+Mirae Asset Large & Midcap,INE1NPP01017,Siemens Energy India,Capital Goods,Large,0.7486,Electrical Equipment
+Mirae Asset Large & Midcap,INE2J8701016,SKF India (Industrial),Capital Goods,Small,0.7271,Industrial Products
+Mirae Asset Large & Midcap,INE068V01023,Gland Pharma,Healthcare,Small,0.7003,Pharmaceuticals & Biotechnology
+Mirae Asset Large & Midcap,INE09N301011,Gujarat Fluorochemicals,Chemicals,Mid,0.6553,Chemicals & Petrochemicals
+Mirae Asset Large & Midcap,INE176A01028,Bata India,Consumer Durables,Small,0.6447,Consumer Durables
+Mirae Asset Large & Midcap,INE844O01030,Gujarat Energy,Oil Gas & Consumable Fuels,Small,0.6283,Gas
+Mirae Asset Large & Midcap,INE745G01043,Multi Commodity Exchange of India,Financial Services,Mid,0.6065,Capital Markets
+Mirae Asset Large & Midcap,INE640A01023,SKF India,Automobile and Auto Components,Small,0.6057,Auto Components
+Mirae Asset Large & Midcap,INE348B01021,Century Plyboards (India),Consumer Durables,Small,0.5986,Consumer Durables
+Mirae Asset Large & Midcap,INE603J01030,PI Industries,Chemicals,Mid,0.5945,Fertilizers & Agrochemicals
+Mirae Asset Large & Midcap,INE081A01020,Tata Steel,Metals & Mining,Large,0.5286,Ferrous Metals
+Mirae Asset Large & Midcap,INE094A01015,Hindustan Petroleum Corporation,Oil Gas & Consumable Fuels,Mid,0.4872,Petroleum Products
+Mirae Asset Large & Midcap,INE171A01029,Federal Bank,Financial Services,Mid,0.4786,Banks
+Mirae Asset Large & Midcap,INE513A01022,Schaeffler India,Automobile and Auto Components,Mid,0.4339,Auto Components
+Mirae Asset Large & Midcap,INE0CAZ01013,Urban Company,Consumer Services,Small,0.3896,Retailing
+Mirae Asset Large & Midcap,INE121E01018,JSW Energy,Power,Mid,0.3651,Power
+Mirae Asset Large & Midcap,INE066F01020,Hindustan Aeronautics,Capital Goods,Large,0.3504,Aerospace & Defense
+Mirae Asset Large & Midcap,INE213A01029,Oil & Natural Gas Corporation,Oil Gas & Consumable Fuels,Large,0.3204,Oil
+Mirae Asset Large & Midcap,INE689W01016,Prince Pipes and Fittings,Capital Goods,Small,0.2678,Industrial Products
+Mirae Asset Large & Midcap,INE155A01022,Tata Motors Passenger Vehicles,Automobile and Auto Components,Large,0.1977,Automobiles
+Mirae Asset Large & Midcap,INE685A01028,Torrent Pharmaceuticals,Healthcare,Large,0.1756,Pharmaceuticals & Biotechnology
+Mirae Asset Large & Midcap,INE0LXG01040,Ola Electric Mobility,Automobile and Auto Components,Small,0.1647,Automobiles
+Mirae Asset Large & Midcap,INE079J01017,Gateway Distriparks,Services,Small,0.1025,Transport Services
+Mirae Asset Large & Midcap,INE721I01024,National Stock Exchange of India,Financial Services,Small,0.0973,Capital Markets
+Mirae Asset Large & Midcap,INE1TUG01013,GSPL Transmission,Oil Gas & Consumable Fuels,Small,0.083,Gas
+Mirae Asset Large & Midcap,INE674K01013,Aditya Birla Capital,Financial Services,Mid,0.0371,Finance
+Mirae Asset Large & Midcap,INE296A01032,Bajaj Finance,Financial Services,Large,0.0231,Finance
+Mirae Asset Large & Midcap,INE280A01028,Titan Company,Consumer Durables,Large,0.0188,Consumer Durables
+Mirae Asset Large & Midcap,INE047A01021,Grasim Industries,Construction Materials,Large,0.0029,Cement & Cement Products

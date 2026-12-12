@@ -1,0 +1,258 @@
+fund,isin,stock,sector,mcap,weight,industry
+Nippon India Small Cap,INE040A01034,HDFC Bank,Financial Services,Large,2.38,Banks
+Nippon India Small Cap,INE257A01026,Bharat Heavy Electricals,Capital Goods,Mid,1.82,Electrical Equipment
+Nippon India Small Cap,INE03K401026,Mahanadi Coalfields,Oil Gas & Consumable Fuels,Small,1.58,Consumable Fuels
+Nippon India Small Cap,INE570L01029,Sai Life Sciences,Healthcare,Small,1.45,Pharmaceuticals & Biotechnology
+Nippon India Small Cap,INE745G01043,Multi Commodity Exchange of India,Financial Services,Mid,1.39,Capital Markets
+Nippon India Small Cap,INE419M01035,TD Power Systems,Capital Goods,Small,1.37,Electrical Equipment
+Nippon India Small Cap,INE036D01028,Karur Vysya Bank,Financial Services,Small,1.36,Banks
+Nippon India Small Cap,INE372A01015,Apar Industries,Capital Goods,Mid,1.35,Electrical Equipment
+Nippon India Small Cap,INE622W01025,ACME Solar Holdings,Power,Small,1.29,Power
+Nippon India Small Cap,INE030A01027,Hindustan Unilever,Fast Moving Consumer Goods,Large,1.18,Diversified FMCG
+Nippon India Small Cap,INE237A01036,Kotak Mahindra Bank,Financial Services,Large,1.11,Banks
+Nippon India Small Cap,INE692A01016,Union Bank of India,Financial Services,Large,1.07,Banks
+Nippon India Small Cap,INE387A01021,Sundram Fasteners,Automobile and Auto Components,Small,1.03,Auto Components
+Nippon India Small Cap,INE238A01034,Axis Bank,Financial Services,Large,1.01,Banks
+Nippon India Small Cap,INE280B01018,Elantas Beck India,Chemicals,Small,1.01,Chemicals & Petrochemicals
+Nippon India Small Cap,INE768C01028,Zydus Wellness,Fast Moving Consumer Goods,Small,0.94,Food Products
+Nippon India Small Cap,INE0LCL01028,Avalon Technologies,Capital Goods,Small,0.93,Electrical Equipment
+Nippon India Small Cap,INE119A01028,Balrampur Chini Mills,Fast Moving Consumer Goods,Small,0.9,Agricultural Food & other Products
+Nippon India Small Cap,INE00LO01017,Craftsman Automation,Automobile and Auto Components,Small,0.88,Auto Components
+Nippon India Small Cap,INE548C01032,Emami,Fast Moving Consumer Goods,Small,0.88,Personal Products
+Nippon India Small Cap,INE732A01036,Kirloskar Brothers,Capital Goods,Small,0.85,Industrial Products
+Nippon India Small Cap,INE914M01019,Aster DM Quality Care,Healthcare,Mid,0.81,Healthcare Services
+Nippon India Small Cap,INE398R01022,Syngene International,Healthcare,Small,0.8,Healthcare Services
+Nippon India Small Cap,INE716A01013,Whirlpool of India,Consumer Durables,Small,0.79,Consumer Durables
+Nippon India Small Cap,INE589A01014,NLC India,Power,Mid,0.78,Power
+Nippon India Small Cap,INE068V01023,Gland Pharma,Healthcare,Small,0.77,Pharmaceuticals & Biotechnology
+Nippon India Small Cap,INE872H01027,Lumax Auto Technologies,Automobile and Auto Components,Small,0.76,Auto Components
+Nippon India Small Cap,INE540H01012,Voltamp Transformers,Capital Goods,Small,0.76,Electrical Equipment
+Nippon India Small Cap,INE439A01020,Asahi India Glass,Automobile and Auto Components,Small,0.73,Auto Components
+Nippon India Small Cap,INE146L01010,Kirloskar Oil Eng,Capital Goods,Small,0.71,Industrial Products
+Nippon India Small Cap,INE974X01010,Tube Investments of India,Automobile and Auto Components,Mid,0.71,Auto Components
+Nippon India Small Cap,INE031B01049,Ajanta Pharmaceuticals,Healthcare,Mid,0.69,Pharmaceuticals & Biotechnology
+Nippon India Small Cap,INE864I01014,MTAR Technologies,Capital Goods,Small,0.68,Electrical Equipment
+Nippon India Small Cap,INE944F01028,Radico Khaitan,Fast Moving Consumer Goods,Mid,0.67,Beverages
+Nippon India Small Cap,INE572E01012,PNB Housing Finance,Financial Services,Small,0.67,Finance
+Nippon India Small Cap,INE825A01020,Vardhman Textiles,Textiles,Small,0.66,Textiles & Apparels
+Nippon India Small Cap,INE088F01024,Paradeep Phosphates,Chemicals,Small,0.66,Fertilizers & Agrochemicals
+Nippon India Small Cap,INE191H01014,PVR INOX,Media Entertainment & Publication,Small,0.65,Entertainment
+Nippon India Small Cap,INE673O01025,TBO Tek,Consumer Services,Small,0.64,Leisure Services
+Nippon India Small Cap,INE0HOQ01053,Billionbrains Garage Ventures,Financial Services,Mid,0.64,Capital Markets
+Nippon India Small Cap,INE811A01038,Kirloskar Pneumatic Company,Capital Goods,Small,0.64,Industrial Products
+Nippon India Small Cap,INE182A01018,Pfizer,Healthcare,Small,0.63,Pharmaceuticals & Biotechnology
+Nippon India Small Cap,INE738I01010,eClerx Services,Services,Small,0.63,Commercial Services & Supplies
+Nippon India Small Cap,INE148O01028,Delhivery,Services,Small,0.63,Transport Services
+Nippon India Small Cap,INE795G01014,HDFC Life Insurance Company,Financial Services,Large,0.62,Insurance
+Nippon India Small Cap,INE048G01026,Navin Fluorine International,Chemicals,Small,0.62,Chemicals & Petrochemicals
+Nippon India Small Cap,INE192A01025,Tata Consumer Products,Fast Moving Consumer Goods,Large,0.6,Agricultural Food & other Products
+Nippon India Small Cap,INE0UH301010,Omnitech Engineering,Capital Goods,Small,0.6,Industrial Manufacturing
+Nippon India Small Cap,INE935N01020,Dixon Technologies (India),Consumer Durables,Mid,0.59,Consumer Durables
+Nippon India Small Cap,INE220B01022,Kalpataru Projects International,Construction,Small,0.58,Construction
+Nippon India Small Cap,INE967H01025,Krishna Institute of Medical Sciences,Healthcare,Small,0.58,Healthcare Services
+Nippon India Small Cap,INE05HV01027,Central Mine Planning & Design Institute,Services,Small,0.57,Commercial Services & Supplies
+Nippon India Small Cap,INE858B01029,ISGEC Heavy Engineering,Construction,Small,0.57,Construction
+Nippon India Small Cap,INE154A01025,ITC,Fast Moving Consumer Goods,Large,0.56,Diversified FMCG
+Nippon India Small Cap,INE042A01014,Escorts Kubota,Capital Goods,Mid,0.56,"Agricultural, Commercial & Construction Vehicles"
+Nippon India Small Cap,INE062A01020,State Bank of India,Financial Services,Large,0.56,Banks
+Nippon India Small Cap,INE686Y01026,Fine Organic Industries,Chemicals,Small,0.55,Chemicals & Petrochemicals
+Nippon India Small Cap,INE0LP301011,Physicswallah,Consumer Services,Small,0.55,Other Consumer Services
+Nippon India Small Cap,INE066F01020,Hindustan Aeronautics,Capital Goods,Large,0.55,Aerospace & Defense
+Nippon India Small Cap,INE699H01024,AWL Agri Business,Fast Moving Consumer Goods,Small,0.54,Agricultural Food & other Products
+Nippon India Small Cap,INE284A01012,Esab India,Capital Goods,Small,0.54,Industrial Products
+Nippon India Small Cap,INE073K01018,Sona BLW Precision Forgings,Automobile and Auto Components,Small,0.53,Auto Components
+Nippon India Small Cap,INE00WC01027,Affle 3i,Information Technology,Small,0.52,IT - Services
+Nippon India Small Cap,INE887G01027,Gokaldas Exports,Textiles,Small,0.52,Textiles & Apparels
+Nippon India Small Cap,INE325A01013,Timken India,Capital Goods,Small,0.52,Industrial Products
+Nippon India Small Cap,INE16NZ01023,Orkla India,Fast Moving Consumer Goods,Small,0.52,Food Products
+Nippon India Small Cap,INE12UN01015,Shadowfax Technologies,Services,Small,0.51,Transport Services
+Nippon India Small Cap,INE120A01034,Carborundum Universal,Capital Goods,Small,0.51,Industrial Products
+Nippon India Small Cap,INE930H01031,K.P.R. Mill,Textiles,Mid,0.51,Textiles & Apparels
+Nippon India Small Cap,INE331A01037,The Ramco Cements,Construction Materials,Small,0.51,Cement & Cement Products
+Nippon India Small Cap,INE203A01020,AstraZeneca Pharma India,Healthcare,Small,0.5,Pharmaceuticals & Biotechnology
+Nippon India Small Cap,INE404A01024,Aditya Birla Sun Life AMC,Financial Services,Small,0.5,Capital Markets
+Nippon India Small Cap,INE953O01021,Sansera Engineering,Automobile and Auto Components,Small,0.5,Auto Components
+Nippon India Small Cap,INE511C01022,Poonawalla Fincorp,Financial Services,Small,0.49,Finance
+Nippon India Small Cap,INE304W01038,Bluestone Jewellery and Lifestyle,Consumer Durables,Small,0.49,Consumer Durables
+Nippon India Small Cap,INE348L01012,Mas Financial Services,Financial Services,Small,0.48,Finance
+Nippon India Small Cap,INE199A01012,Procter & Gamble Health,Healthcare,Small,0.48,Pharmaceuticals & Biotechnology
+Nippon India Small Cap,INE138Y01010,Kfin Technologies,Financial Services,Small,0.47,Capital Markets
+Nippon India Small Cap,INE386C01029,Astra Microwave Products,Capital Goods,Small,0.46,Aerospace & Defense
+Nippon India Small Cap,INE202Z01029,TSF Investments,Financial Services,Small,0.45,Finance
+Nippon India Small Cap,INE736A01011,Central Depository Services (India),Financial Services,Small,0.45,Capital Markets
+Nippon India Small Cap,INE725G01011,ICRA,Financial Services,Small,0.44,Capital Markets
+Nippon India Small Cap,INE235A01022,Finolex Cables,Capital Goods,Small,0.44,Industrial Products
+Nippon India Small Cap,INE142Z01019,Orient Electric,Consumer Durables,Small,0.43,Consumer Durables
+Nippon India Small Cap,INE976G01028,RBL Bank,Financial Services,Small,0.43,Banks
+Nippon India Small Cap,INE262H01021,Persistent Systems,Information Technology,Mid,0.43,IT - Software
+Nippon India Small Cap,INE020B01018,REC,Financial Services,Mid,0.43,Finance
+Nippon India Small Cap,INE472A01039,Blue Star,Consumer Durables,Mid,0.43,Consumer Durables
+Nippon India Small Cap,INE600K01018,Galaxy Surfactants,Chemicals,Small,0.43,Chemicals & Petrochemicals
+Nippon India Small Cap,INE053A01029,Indian Hotels Co.,Consumer Services,Mid,0.43,Leisure Services
+Nippon India Small Cap,INE0CLI01024,Rategain Travel Technologies,Information Technology,Small,0.43,IT - Software
+Nippon India Small Cap,INE136B01020,Cyient,Information Technology,Small,0.41,IT - Services
+Nippon India Small Cap,INE348B01021,Century Plyboards (India),Consumer Durables,Small,0.4,Consumer Durables
+Nippon India Small Cap,INE536A01023,Grindwell Norton,Capital Goods,Small,0.39,Industrial Products
+Nippon India Small Cap,INE552Z01027,Allied Blenders and Distillers,Fast Moving Consumer Goods,Small,0.39,Beverages
+Nippon India Small Cap,INE299U01018,Crompton Greaves Consumer Electricals,Consumer Durables,Small,0.39,Consumer Durables
+Nippon India Small Cap,INE775A01035,Samvardhana Motherson International,Automobile and Auto Components,Large,0.38,Auto Components
+Nippon India Small Cap,INE491A01021,City Union Bank,Financial Services,Small,0.38,Banks
+Nippon India Small Cap,INE797F01020,Jubilant Foodworks,Consumer Services,Mid,0.38,Leisure Services
+Nippon India Small Cap,INE742F01042,Adani Ports and Special Economic Zone,Services,Large,0.36,Transport Infrastructure
+Nippon India Small Cap,INE933K01021,Bajaj Consumer Care,Fast Moving Consumer Goods,Small,0.35,Personal Products
+Nippon India Small Cap,INE288B01029,Deepak Nitrite,Chemicals,Small,0.35,Chemicals & Petrochemicals
+Nippon India Small Cap,INE075I01017,Healthcare Global Enterprises,Healthcare,Small,0.35,Healthcare Services
+Nippon India Small Cap,INE226A01021,Voltas,Consumer Durables,Mid,0.35,Consumer Durables
+Nippon India Small Cap,INE659A01023,Sudarshan Chemical Industries,Chemicals,Small,0.34,Chemicals & Petrochemicals
+Nippon India Small Cap,INE112L01020,Metropolis Healthcare,Healthcare,Small,0.33,Healthcare Services
+Nippon India Small Cap,INE15B701018,Pine Labs,Financial Services,Small,0.33,Financial Technology (Fintech)
+Nippon India Small Cap,INE473A01011,Linde India,Chemicals,Mid,0.33,Chemicals & Petrochemicals
+Nippon India Small Cap,INE690A01028,TTK Prestige,Consumer Durables,Small,0.33,Consumer Durables
+Nippon India Small Cap,INE854D01024,United Spirits,Fast Moving Consumer Goods,Mid,0.33,Beverages
+Nippon India Small Cap,INE594H01019,Thyrocare Technologies,Healthcare,Small,0.32,Healthcare Services
+Nippon India Small Cap,INE718I01012,JSW Cement,Construction Materials,Small,0.32,Cement & Cement Products
+Nippon India Small Cap,INE970X01018,Lemon Tree Hotels,Consumer Services,Small,0.32,Leisure Services
+Nippon India Small Cap,INE1CDF01017,Vedanta Aluminium Metal,Metals & Mining,Large,0.32,Non - Ferrous Metals
+Nippon India Small Cap,INE685A01028,Torrent Pharmaceuticals,Healthcare,Large,0.32,Pharmaceuticals & Biotechnology
+Nippon India Small Cap,INE0AQ201015,Leela Palaces Hotels & Resorts,Consumer Services,Small,0.32,Leisure Services
+Nippon India Small Cap,INE079A01024,Ambuja Cements,Construction Materials,Large,0.32,Cement & Cement Products
+Nippon India Small Cap,INE600L01024,Dr. Lal Path Labs,Healthcare,Small,0.31,Healthcare Services
+Nippon India Small Cap,INE263A01024,Bharat Electronics,Capital Goods,Large,0.31,Aerospace & Defense
+Nippon India Small Cap,INE530B01024,IIFL Finance,Financial Services,Small,0.31,Finance
+Nippon India Small Cap,INE0ONG01011,NTPC Green Energy,Power,Mid,0.31,Power
+Nippon India Small Cap,INE245A01021,Tata Power Co.,Power,Large,0.3,Power
+Nippon India Small Cap,INE302A01020,Exide Industries,Automobile and Auto Components,Mid,0.3,Auto Components
+Nippon India Small Cap,INE643A01035,Jtekt India,Automobile and Auto Components,Small,0.3,Auto Components
+Nippon India Small Cap,INE769A01020,Aarti Industries,Chemicals,Small,0.3,Chemicals & Petrochemicals
+Nippon India Small Cap,INE134E01011,Power Finance Corporation,Financial Services,Large,0.3,Finance
+Nippon India Small Cap,INE707A01012,Vindhya Telelinks,Construction,Small,0.29,Construction
+Nippon India Small Cap,INE894V01022,Belrise Industries,Automobile and Auto Components,Small,0.29,Auto Components
+Nippon India Small Cap,INE850D01014,Godrej Agrovet,Fast Moving Consumer Goods,Small,0.29,Food Products
+Nippon India Small Cap,INE05C901015,Juniper Green Energy,Power,Small,0.28,Power
+Nippon India Small Cap,INE976A01021,West Coast Paper Mills,Diversified,Small,0.28,"Paper, Forest & Jute Products"
+Nippon India Small Cap,INE217B01036,Kajaria Ceramics,Consumer Durables,Small,0.28,Consumer Durables
+Nippon India Small Cap,INE028A01039,Bank of Baroda,Financial Services,Large,0.28,Banks
+Nippon India Small Cap,INE202B01038,Piramal Finance,Financial Services,Mid,0.28,Finance
+Nippon India Small Cap,INE752H01013,CARE Ratings,Financial Services,Small,0.27,Capital Markets
+Nippon India Small Cap,INE340A01012,Birla Corporation,Construction Materials,Small,0.27,Cement & Cement Products
+Nippon India Small Cap,INE0IX101010,Data Patterns (India),Capital Goods,Small,0.27,Aerospace & Defense
+Nippon India Small Cap,INE806T01020,Sapphire Foods India,Consumer Services,Small,0.27,Leisure Services
+Nippon India Small Cap,INE055A01016,Aditya Birla Real Estate,Realty,Small,0.27,Realty
+Nippon India Small Cap,INE227W01023,Clean Science and Technology,Chemicals,Small,0.25,Chemicals & Petrochemicals
+Nippon India Small Cap,INE342G01023,NIIT Learning Systems,Consumer Services,Small,0.25,Other Consumer Services
+Nippon India Small Cap,INE010J01012,Tejas Networks,Telecommunication,Small,0.24,Telecom - Equipment & Accessories
+Nippon India Small Cap,INE044A01036,Sun Pharmaceutical Industries,Healthcare,Large,0.24,Pharmaceuticals & Biotechnology
+Nippon India Small Cap,INE570A01022,ION Exchange (India),Power,Small,0.24,Other Utilities
+Nippon India Small Cap,INE457L01029,PG Electroplast,Consumer Durables,Small,0.24,Consumer Durables
+Nippon India Small Cap,INE536H01010,CIE Automotive India,Automobile and Auto Components,Small,0.24,Auto Components
+Nippon India Small Cap,INE668F01031,Jyothy Labs,Fast Moving Consumer Goods,Small,0.23,Household Products
+Nippon India Small Cap,INE462A01022,Bayer Cropscience,Chemicals,Small,0.23,Fertilizers & Agrochemicals
+Nippon India Small Cap,INE410P01011,Narayana Hrudayalaya,Healthcare,Mid,0.23,Healthcare Services
+Nippon India Small Cap,INE14LE01019,Aditya Birla Lifestyle Brands,Consumer Services,Small,0.23,Retailing
+Nippon India Small Cap,INE172A01027,Castrol India,Oil Gas & Consumable Fuels,Small,0.23,Petroleum Products
+Nippon India Small Cap,INE189B01011,Styrenix Performance Materials,Chemicals,Small,0.23,Chemicals & Petrochemicals
+Nippon India Small Cap,INE0JUS01029,Harsha Engineers International,Capital Goods,Small,0.22,Industrial Products
+Nippon India Small Cap,INE271C01023,DLF,Realty,Large,0.22,Realty
+Nippon India Small Cap,INE324A01032,Jindal Saw,Capital Goods,Small,0.22,Industrial Products
+Nippon India Small Cap,INE01QM01018,eMudhra,Information Technology,Small,0.22,IT - Services
+Nippon India Small Cap,INE320J01015,RITES,Construction,Small,0.21,Construction
+Nippon India Small Cap,INE634A01018,Honda India Power Products,Capital Goods,Small,0.21,Industrial Manufacturing
+Nippon India Small Cap,INE0BS701011,Premier Energies,Capital Goods,Mid,0.21,Electrical Equipment
+Nippon India Small Cap,INE00IT01020,Milky Mist Dairy Food,Fast Moving Consumer Goods,Small,0.21,Food Products
+Nippon India Small Cap,INE513A01022,Schaeffler India,Automobile and Auto Components,Mid,0.21,Auto Components
+Nippon India Small Cap,INE955D01029,Genus Power Infrastructures,Capital Goods,Small,0.2,Electrical Equipment
+Nippon India Small Cap,INE00H001014,Swiggy,Consumer Services,Mid,0.2,Retailing
+Nippon India Small Cap,INE205A01025,Vedanta,Metals & Mining,Large,0.2,Diversified Metals
+Nippon India Small Cap,INE764D01017,V.S.T Tillers Tractors,Automobile and Auto Components,Small,0.2,"Agricultural, Commercial & Construction Vehicles"
+Nippon India Small Cap,INE791I01019,Brigade Enterprises,Realty,Small,0.19,Realty
+Nippon India Small Cap,INE058A01010,Sanofi India,Healthcare,Small,0.19,Pharmaceuticals & Biotechnology
+Nippon India Small Cap,INE301A01014,Raymond,Capital Goods,Small,0.19,Industrial Manufacturing
+Nippon India Small Cap,INE258B01022,FDC,Healthcare,Small,0.19,Pharmaceuticals & Biotechnology
+Nippon India Small Cap,INE743M01012,RHI MAGNESITA INDIA,Capital Goods,Small,0.19,Industrial Products
+Nippon India Small Cap,INE258G01013,Sumitomo Chemical India,Chemicals,Small,0.19,Fertilizers & Agrochemicals
+Nippon India Small Cap,INE597I01028,Sharda Motor Industries,Automobile and Auto Components,Small,0.18,Auto Components
+Nippon India Small Cap,INE321T01012,DOMS Industries,Fast Moving Consumer Goods,Small,0.18,Household Products
+Nippon India Small Cap,INE04I401011,KPIT Technologies,Information Technology,Small,0.18,IT - Software
+Nippon India Small Cap,INE004A01022,Protean eGov Technologies,Information Technology,Small,0.18,IT - Services
+Nippon India Small Cap,INE085A01013,Chambal Fertilizers & Chemicals,Chemicals,Small,0.18,Fertilizers & Agrochemicals
+Nippon India Small Cap,INE342J01019,ZF Commercial Vehicle Control Systems India,Automobile and Auto Components,Small,0.18,Auto Components
+Nippon India Small Cap,INE216P01012,Aavas Financiers,Financial Services,Small,0.17,Finance
+Nippon India Small Cap,INE741K01010,CreditAccess Grameen,Financial Services,Small,0.17,Finance
+Nippon India Small Cap,INE497B01018,Seamec,Services,Small,0.17,Transport Services
+Nippon India Small Cap,INE477A01020,Can Fin Homes,Financial Services,Small,0.17,Finance
+Nippon India Small Cap,INE486A01021,CESC,Power,Small,0.17,Power
+Nippon India Small Cap,INE269B01029,LMW,Capital Goods,Small,0.17,Industrial Manufacturing
+Nippon India Small Cap,INE410B01037,Vinati Organics,Chemicals,Small,0.17,Chemicals & Petrochemicals
+Nippon India Small Cap,INE621L01012,Texmaco Rail & Engineering,Capital Goods,Small,0.17,Industrial Manufacturing
+Nippon India Small Cap,INE596I01020,Computer Age Management Services,Financial Services,Small,0.17,Capital Markets
+Nippon India Small Cap,INE337A01034,LG Balakrishnan & Bros,Automobile and Auto Components,Small,0.17,Auto Components
+Nippon India Small Cap,INE449A01011,Automotive Axles,Automobile and Auto Components,Small,0.16,Auto Components
+Nippon India Small Cap,INE09VQ01012,Indigo Paints,Consumer Durables,Small,0.16,Consumer Durables
+Nippon India Small Cap,INE171Z01026,Bharat Dynamics,Capital Goods,Mid,0.16,Aerospace & Defense
+Nippon India Small Cap,INE520A01027,Zensar Technolgies,Information Technology,Small,0.16,IT - Software
+Nippon India Small Cap,INE918Z01012,Kaynes Technology India,Capital Goods,Small,0.16,Industrial Manufacturing
+Nippon India Small Cap,INE559R01029,Landmark Cars,Automobile and Auto Components,Small,0.16,Automobiles
+Nippon India Small Cap,INE074A01025,Praj Industries,Capital Goods,Small,0.15,Industrial Manufacturing
+Nippon India Small Cap,INE0UOS01011,Sanofi Consumer Healthcare India,Healthcare,Small,0.15,Pharmaceuticals & Biotechnology
+Nippon India Small Cap,INE03EI01018,Max Estates,Realty,Small,0.15,Realty
+Nippon India Small Cap,INE947N01017,Aequs,Capital Goods,Small,0.15,Aerospace & Defense
+Nippon India Small Cap,INE285A01027,Elgi Equipments,Capital Goods,Small,0.15,Industrial Products
+Nippon India Small Cap,INE278H01035,Sandhar Technologies,Automobile and Auto Components,Small,0.15,Auto Components
+Nippon India Small Cap,INE0DK501011,Piramal Pharma,Healthcare,Small,0.15,Pharmaceuticals & Biotechnology
+Nippon India Small Cap,INE218I01013,Canara Robeco Asset Management Company,Financial Services,Small,0.14,Capital Markets
+Nippon India Small Cap,INE599M01018,Just Dial,Consumer Services,Small,0.14,Retailing
+Nippon India Small Cap,INE0JA001018,Venus Pipes And Tubes,Capital Goods,Small,0.13,Industrial Products
+Nippon India Small Cap,INE386A01023,Vesuvius India,Capital Goods,Small,0.13,Industrial Products
+Nippon India Small Cap,INE094J01016,UTI Asset Management Company,Financial Services,Small,0.12,Capital Markets
+Nippon India Small Cap,INE101I01011,Afcons Infrastructure,Construction,Small,0.12,Construction
+Nippon India Small Cap,INE099Z01011,Mishra Dhatu Nigam,Capital Goods,Small,0.12,Aerospace & Defense
+Nippon India Small Cap,INE12UR01024,Fujiyama Power Systems,Capital Goods,Small,0.12,Electrical Equipment
+Nippon India Small Cap,INE961O01016,Rainbow Childrens Medicare,Healthcare,Small,0.12,Healthcare Services
+Nippon India Small Cap,INE544R01021,Greenlam Industries,Consumer Durables,Small,0.12,Consumer Durables
+Nippon India Small Cap,INE055S01018,Cyient Dlm,Capital Goods,Small,0.12,Aerospace & Defense
+Nippon India Small Cap,INE926X01010,H.G. Infra Engineering,Construction,Small,0.11,Construction
+Nippon India Small Cap,INE528L01027,EAAA India Alternatives,Financial Services,Small,0.11,Capital Markets
+Nippon India Small Cap,INE726G01019,ICICI Life Insurance,Financial Services,Mid,0.11,Insurance
+Nippon India Small Cap,INE753U01022,Divgi Torqtransfer Systems,Automobile and Auto Components,Small,0.11,Auto Components
+Nippon India Small Cap,INE787D01026,Balkrishna Industries,Automobile and Auto Components,Mid,0.11,Auto Components
+Nippon India Small Cap,INE13B501022,Saatvik Green Energy,Capital Goods,Small,0.11,Electrical Equipment
+Nippon India Small Cap,INE0KQN01018,Bajel Projects,Capital Goods,Small,0.11,Electrical Equipment
+Nippon India Small Cap,INE193E01025,Bajaj Electricals,Consumer Durables,Small,0.1,Consumer Durables
+Nippon India Small Cap,INE201P01022,G R Infraprojects,Construction,Small,0.1,Construction
+Nippon India Small Cap,INE152M01016,Triveni Turbine,Capital Goods,Small,0.1,Electrical Equipment
+Nippon India Small Cap,INE922K01024,India Shelter Finance Corporation,Financial Services,Small,0.1,Finance
+Nippon India Small Cap,INE836A01035,Birlasoft,Information Technology,Small,0.1,IT - Software
+Nippon India Small Cap,INE0N2P01017,Rishabh Instruments,Capital Goods,Small,0.1,Electrical Equipment
+Nippon India Small Cap,INE0CAZ01013,Urban Company,Consumer Services,Small,0.1,Retailing
+Nippon India Small Cap,INE884B01025,Kirloskar Ferrous Industries,Metals & Mining,Small,0.09,Ferrous Metals
+Nippon India Small Cap,INE034A01011,Arvind,Textiles,Small,0.09,Textiles & Apparels
+Nippon India Small Cap,INE0JPD01013,Sanathan Textiles,Textiles,Small,0.09,Textiles & Apparels
+Nippon India Small Cap,INE633B01018,Polyplex Corporation,Capital Goods,Small,0.09,Industrial Products
+Nippon India Small Cap,INE278Y01022,Campus Activewear,Consumer Durables,Small,0.09,Consumer Durables
+Nippon India Small Cap,INE161A01038,NIIT,Consumer Services,Small,0.09,Other Consumer Services
+Nippon India Small Cap,INE269A01021,Sonata Software,Information Technology,Small,0.09,IT - Software
+Nippon India Small Cap,INE356Y01018,Sahajanand Medical Technologies,Healthcare,Small,0.09,Healthcare Equipment & Supplies
+Nippon India Small Cap,INE0FOO01011,Shiprocket,Services,Small,0.08,Transport Services
+Nippon India Small Cap,INE287B01021,Subros,Capital Goods,Small,0.08,Industrial Products
+Nippon India Small Cap,INE066P01011,Inox Wind,Capital Goods,Small,0.08,Electrical Equipment
+Nippon India Small Cap,INE786A01032,JK Lakshmi Cement,Construction Materials,Small,0.07,Cement & Cement Products
+Nippon India Small Cap,INE28SO01013,Bonfiglioli Transmissions,Capital Goods,Small,0.07,Industrial Manufacturing
+Nippon India Small Cap,INE473B01035,Hatsun Agro Product,Fast Moving Consumer Goods,Small,0.07,Food Products
+Nippon India Small Cap,INE873D01024,Indoco Remedies,Healthcare,Small,0.07,Pharmaceuticals & Biotechnology
+Nippon India Small Cap,INE0PKN01028,SFC Environmental Technologies,Power,Small,0.07,Other Utilities
+Nippon India Small Cap,INE128X01021,Archean Chemical Industries,Chemicals,Small,0.07,Chemicals & Petrochemicals
+Nippon India Small Cap,INE590T01012,Karamtara Engineering,Capital Goods,Small,0.06,Electrical Equipment
+Nippon India Small Cap,INE0BJS01011,Go Fashion (India),Consumer Services,Small,0.05,Retailing
+Nippon India Small Cap,INE637C01025,Pokarna,Consumer Durables,Small,0.05,Consumer Durables
+Nippon India Small Cap,INE389H01022,Kec International,Construction,Small,0.05,Construction
+Nippon India Small Cap,INE063P01018,Equitas Small Finance Bank,Financial Services,Small,0.05,Banks
+Nippon India Small Cap,INE195J01029,PNC Infratech,Construction,Small,0.05,Construction
+Nippon India Small Cap,INE01A001028,Stanley Lifestyles,Consumer Durables,Small,0.04,Consumer Durables
+Nippon India Small Cap,INE1KZI01025,Tempsens Instruments (India),Capital Goods,Small,0.04,Industrial Manufacturing
+Nippon India Small Cap,INE17IR01028,Laser Power And Infra,Capital Goods,Small,0.04,Industrial Products
+Nippon India Small Cap,INE00WV01027,CMR Green Technologies,Capital Goods,Small,0.03,Industrial Products
+Nippon India Small Cap,INE00Q601028,Studds Accessories,Automobile and Auto Components,Small,0.03,Auto Components
+Nippon India Small Cap,INE563J01010,Astec LifeSciences,Chemicals,Small,0.03,Fertilizers & Agrochemicals
+Nippon India Small Cap,INE16W401027,Augmont Enterprises,Metals & Mining,Small,0.02,Non - Ferrous Metals
+Nippon India Small Cap,INE0ISX01025,Kusumgar,Textiles,Small,0.02,Textiles & Apparels
+Nippon India Small Cap,INE575P01011,Star Health and Allied Insurance Company,Financial Services,Small,0.01,Insurance

@@ -1,0 +1,71 @@
+fund,isin,stock,sector,mcap,weight,industry
+Mirae Asset Large Cap,INE040A01034,HDFC Bank,Financial Services,Large,10.359,Banks
+Mirae Asset Large Cap,INE090A01021,ICICI Bank,Financial Services,Large,9.7559,Banks
+Mirae Asset Large Cap,INE002A01018,Reliance Industries,Oil Gas & Consumable Fuels,Large,5.9355,Petroleum Products
+Mirae Asset Large Cap,INE397D01024,Bharti Airtel,Telecommunication,Large,5.3659,Telecom - Services
+Mirae Asset Large Cap,INE009A01021,Infosys,Information Technology,Large,4.031,IT - Software
+Mirae Asset Large Cap,INE238A01034,Axis Bank,Financial Services,Large,3.8075,Banks
+Mirae Asset Large Cap,INE062A01020,State Bank of India,Financial Services,Large,3.6515,Banks
+Mirae Asset Large Cap,INE018A01030,Larsen & Toubro,Construction,Large,3.4236,Construction
+Mirae Asset Large Cap,INE101A01026,Mahindra & Mahindra,Automobile and Auto Components,Large,2.9847,Automobiles
+Mirae Asset Large Cap,INE758T01015,Eternal,Consumer Services,Large,2.7444,Retailing
+Mirae Asset Large Cap,INE467B01029,Tata Consultancy Services,Information Technology,Large,2.5956,IT - Software
+Mirae Asset Large Cap,INE296A01032,Bajaj Finance,Financial Services,Large,2.5519,Finance
+Mirae Asset Large Cap,INE585B01010,Maruti Suzuki India,Automobile and Auto Components,Large,2.4467,Automobiles
+Mirae Asset Large Cap,INE154A01025,ITC,Fast Moving Consumer Goods,Large,2.0625,Diversified FMCG
+Mirae Asset Large Cap,INE237A01036,Kotak Mahindra Bank,Financial Services,Large,1.8131,Banks
+Mirae Asset Large Cap,INE721A01047,Shriram Finance,Financial Services,Large,1.7573,Finance
+Mirae Asset Large Cap,INE021A01026,Asian Paints,Consumer Durables,Large,1.5447,Consumer Durables
+Mirae Asset Large Cap,INE081A01020,Tata Steel,Metals & Mining,Large,1.4659,Ferrous Metals
+Mirae Asset Large Cap,INE066A01021,Eicher Motors,Automobile and Auto Components,Large,1.4527,Automobiles
+Mirae Asset Large Cap,INE982J01020,One 97 Communications,Financial Services,Mid,1.4192,Financial Technology (Fintech)
+Mirae Asset Large Cap,INE044A01036,Sun Pharmaceutical Industries,Healthcare,Large,1.3598,Pharmaceuticals & Biotechnology
+Mirae Asset Large Cap,INE437A01024,Apollo Hospitals Enterprise,Healthcare,Large,1.3543,Healthcare Services
+Mirae Asset Large Cap,INE733E01010,NTPC,Power,Large,1.287,Power
+Mirae Asset Large Cap,INE1CDF01017,Vedanta Aluminium Metal,Metals & Mining,Large,1.2439,Non - Ferrous Metals
+Mirae Asset Large Cap,INE795G01014,HDFC Life Insurance Company,Financial Services,Large,1.2155,Insurance
+Mirae Asset Large Cap,INE216A01030,Britannia Industries,Fast Moving Consumer Goods,Large,1.1753,Food Products
+Mirae Asset Large Cap,INE298A01020,Cummins India,Capital Goods,Large,1.1346,Industrial Products
+Mirae Asset Large Cap,INE1NPP01017,Siemens Energy India,Capital Goods,Large,1.0289,Electrical Equipment
+Mirae Asset Large Cap,INE102D01028,Godrej Consumer Products,Fast Moving Consumer Goods,Large,0.931,Personal Products
+Mirae Asset Large Cap,INE749A01030,Jindal Steel,Metals & Mining,Large,0.9271,Ferrous Metals
+Mirae Asset Large Cap,INE123W01016,SBI Life Insurance Company,Financial Services,Large,0.8319,Insurance
+Mirae Asset Large Cap,INE200M01039,Varun Beverages,Fast Moving Consumer Goods,Large,0.8263,Beverages
+Mirae Asset Large Cap,INE079A01024,Ambuja Cements,Construction Materials,Large,0.8102,Cement & Cement Products
+Mirae Asset Large Cap,INE121E01018,JSW Energy,Power,Mid,0.7892,Power
+Mirae Asset Large Cap,INE280A01028,Titan Company,Consumer Durables,Large,0.7288,Consumer Durables
+Mirae Asset Large Cap,INE027H01010,Max Healthcare Institute,Healthcare,Large,0.7278,Healthcare Services
+Mirae Asset Large Cap,INE742F01042,Adani Ports and Special Economic Zone,Services,Large,0.7242,Transport Infrastructure
+Mirae Asset Large Cap,INE0HOQ01053,Billionbrains Garage Ventures,Financial Services,Mid,0.7171,Capital Markets
+Mirae Asset Large Cap,INE073K01018,Sona BLW Precision Forgings,Automobile and Auto Components,Small,0.6998,Auto Components
+Mirae Asset Large Cap,INE003A01024,Siemens,Capital Goods,Large,0.6553,Electrical Equipment
+Mirae Asset Large Cap,INE849A01020,Trent,Consumer Services,Large,0.6511,Retailing
+Mirae Asset Large Cap,INE263A01024,Bharat Electronics,Capital Goods,Large,0.6127,Aerospace & Defense
+Mirae Asset Large Cap,INE089A01031,Dr. Reddy's Laboratories,Healthcare,Large,0.6123,Pharmaceuticals & Biotechnology
+Mirae Asset Large Cap,INE0VDM01015,Meesho,Consumer Services,Mid,0.5738,Retailing
+Mirae Asset Large Cap,INE029A01011,Bharat Petroleum Corporation,Oil Gas & Consumable Fuels,Large,0.5665,Petroleum Products
+Mirae Asset Large Cap,INE670K01029,Lodha Developers,Realty,Mid,0.5408,Realty
+Mirae Asset Large Cap,INE220B01022,Kalpataru Projects International,Construction,Small,0.5384,Construction
+Mirae Asset Large Cap,INE095A01012,IndusInd Bank,Financial Services,Mid,0.3804,Banks
+Mirae Asset Large Cap,INE325A01013,Timken India,Capital Goods,Small,0.3242,Industrial Products
+Mirae Asset Large Cap,INE299U01018,Crompton Greaves Consumer Electricals,Consumer Durables,Small,0.3236,Consumer Durables
+Mirae Asset Large Cap,INE134E01011,Power Finance Corporation,Financial Services,Large,0.3194,Finance
+Mirae Asset Large Cap,INE721I01024,National Stock Exchange of India,Financial Services,Small,0.2971,Capital Markets
+Mirae Asset Large Cap,INE09N301011,Gujarat Fluorochemicals,Chemicals,Mid,0.2891,Chemicals & Petrochemicals
+Mirae Asset Large Cap,INE192R01011,Avenue Supermarts,Consumer Services,Large,0.2847,Retailing
+Mirae Asset Large Cap,INE255A01020,EPL,Capital Goods,Small,0.2769,Industrial Products
+Mirae Asset Large Cap,INE05C901015,Juniper Green Energy,Power,Small,0.257,Power
+Mirae Asset Large Cap,INE0BJO01010,Jio Platforms,Telecommunication,Small,0.2502,Telecom - Services
+Mirae Asset Large Cap,INE615H01020,Titagarh Rail Systems,Capital Goods,Small,0.2455,Industrial Manufacturing
+Mirae Asset Large Cap,INE318A01026,Pidilite Industries,Chemicals,Large,0.2437,Chemicals & Petrochemicals
+Mirae Asset Large Cap,INE646L01027,InterGlobe Aviation,Services,Large,0.2436,Transport Services
+Mirae Asset Large Cap,INE0CAZ01013,Urban Company,Consumer Services,Small,0.2398,Retailing
+Mirae Asset Large Cap,INE513A01022,Schaeffler India,Automobile and Auto Components,Mid,0.2387,Auto Components
+Mirae Asset Large Cap,INE671H01015,Sobha,Realty,Small,0.2253,Realty
+Mirae Asset Large Cap,INE2J8701016,SKF India (Industrial),Capital Goods,Small,0.2043,Industrial Products
+Mirae Asset Large Cap,INE022Q01020,Indian Energy Exchange,Financial Services,Small,0.1888,Capital Markets
+Mirae Asset Large Cap,INE00H001014,Swiggy,Consumer Services,Mid,0.1188,Retailing
+Mirae Asset Large Cap,INE068V01023,Gland Pharma,Healthcare,Small,0.1027,Pharmaceuticals & Biotechnology
+Mirae Asset Large Cap,INE271C01023,DLF,Realty,Large,0.0029,Realty
+Mirae Asset Large Cap,INE745G01043,Multi Commodity Exchange of India,Financial Services,Mid,0.0012,Capital Markets
+Mirae Asset Large Cap,INE417T01026,PB Fintech,Financial Services,Mid,0.0006,Financial Technology (Fintech)

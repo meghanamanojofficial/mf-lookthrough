@@ -5,3 +5,4 @@ out/
 data/*.csv
 .env
 *.zip
+data/raw/

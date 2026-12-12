@@ -28,9 +28,10 @@ def combined_exposure(holdings: pd.DataFrame, amounts: dict[str, float]) -> pd.D
     h["amount"] = h["fund"].map(amounts)
     h["rupees"] = h["w"] * h["amount"]
     total = sum(amounts.values())
-    g = (
-        h.groupby(["isin", "stock", "sector", "mcap"], as_index=False)
-        .agg(rupees=("rupees", "sum"), n_funds=("fund", "nunique"))
+    # group on ISIN only: AMCs spell names differently ("HDFC Bank Ltd." vs "HDFC Bank Limited")
+    g = h.groupby("isin", as_index=False).agg(
+        stock=("stock", "first"), sector=("sector", "first"), mcap=("mcap", "first"),
+        rupees=("rupees", "sum"), n_funds=("fund", "nunique"),
     )
     g["pct_of_portfolio"] = 100 * g["rupees"] / total
     return g.sort_values("pct_of_portfolio", ascending=False).reset_index(drop=True)

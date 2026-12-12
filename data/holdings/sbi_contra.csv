@@ -1,0 +1,87 @@
+fund,isin,stock,sector,mcap,weight,industry
+SBI Contra,INE040A01034,HDFC Bank,Financial Services,Large,6.6,Banks
+SBI Contra,INE090A01021,ICICI Bank,Financial Services,Large,5.22,Banks
+SBI Contra,INE002A01018,Reliance Industries,Oil Gas & Consumable Fuels,Large,5.1,Petroleum Products
+SBI Contra,INE376G01013,Biocon,Healthcare,Mid,3.05,Pharmaceuticals & Biotechnology
+SBI Contra,INE121J01017,Indus Towers,Telecommunication,Mid,2.54,Telecom - Services
+SBI Contra,INE154A01025,ITC,Fast Moving Consumer Goods,Large,2.52,Diversified FMCG
+SBI Contra,INE129A01019,GAIL (India),Oil Gas & Consumable Fuels,Large,2.44,Gas
+SBI Contra,INE813H01021,Torrent Power,Power,Mid,2.19,Power
+SBI Contra,INE160A01022,Punjab National Bank,Financial Services,Large,2.1,Banks
+SBI Contra,INE062A01020,State Bank of India,Financial Services,Large,1.82,Banks
+SBI Contra,INE081A01020,Tata Steel,Metals & Mining,Large,1.8,Ferrous Metals
+SBI Contra,INE237A01036,Kotak Mahindra Bank,Financial Services,Large,1.76,Banks
+SBI Contra,INE009A01021,Infosys,Information Technology,Large,1.72,IT - Software
+SBI Contra,INE388Y01029,FSN E-Commerce Ventures,Consumer Services,Mid,1.67,Retailing
+SBI Contra,INE774D01024,Mahindra & Mahindra Financial Services,Financial Services,Mid,1.66,Finance
+SBI Contra,INE016A01026,Dabur India,Fast Moving Consumer Goods,Mid,1.59,Personal Products
+SBI Contra,INE880J01026,JSW Infrastructure,Services,Mid,1.48,Transport Infrastructure
+SBI Contra,INE669C01036,Tech Mahindra,Information Technology,Large,1.47,IT - Software
+SBI Contra,INE914M01019,Aster DM Quality Care,Healthcare,Mid,1.46,Healthcare Services
+SBI Contra,INE238A01034,Axis Bank,Financial Services,Large,1.42,Banks
+SBI Contra,INE397D01024,Bharti Airtel,Telecommunication,Large,1.41,Telecom - Services
+SBI Contra,INE148O01028,Delhivery,Services,Small,1.34,Transport Services
+SBI Contra,INE545U01014,Bandhan Bank,Financial Services,Small,1.3,Banks
+SBI Contra,INE917I01010,Bajaj Auto,Automobile and Auto Components,Large,1.22,Automobiles
+SBI Contra,INE059A01026,Cipla,Healthcare,Large,1.16,Pharmaceuticals & Biotechnology
+SBI Contra,INE585B01010,Maruti Suzuki India,Automobile and Auto Components,Large,1.14,Automobiles
+SBI Contra,INE726G01019,ICICI Life Insurance,Financial Services,Mid,1.12,Insurance
+SBI Contra,INE213A01029,Oil & Natural Gas Corporation,Oil Gas & Consumable Fuels,Large,1.11,Oil
+SBI Contra,INE1TAE01010,Tata Motors,Capital Goods,Large,1.11,"Agricultural, Commercial & Construction Vehicles"
+SBI Contra,INE120A01034,Carborundum Universal,Capital Goods,Small,1.11,Industrial Products
+SBI Contra,INE038A01020,Hindalco Industries,Metals & Mining,Large,1.09,Non - Ferrous Metals
+SBI Contra,INE242A01010,Indian Oil Corporation,Oil Gas & Consumable Fuels,Large,1.07,Petroleum Products
+SBI Contra,INE628A01036,UPL,Chemicals,Mid,1.04,Fertilizers & Agrochemicals
+SBI Contra,INE848E01016,NHPC,Power,Mid,0.94,Power
+SBI Contra,INE854D01024,United Spirits,Fast Moving Consumer Goods,Mid,0.9,Beverages
+SBI Contra,INE155A01022,Tata Motors Passenger Vehicles,Automobile and Auto Components,Large,0.89,Automobiles
+SBI Contra,INE018A01030,Larsen & Toubro,Construction,Large,0.88,Construction
+SBI Contra,INE068V01023,Gland Pharma,Healthcare,Small,0.8,Pharmaceuticals & Biotechnology
+SBI Contra,INE019A01038,JSW Steel,Metals & Mining,Large,0.8,Ferrous Metals
+SBI Contra,INE047A01021,Grasim Industries,Construction Materials,Large,0.75,Cement & Cement Products
+SBI Contra,INE121E01018,JSW Energy,Power,Mid,0.75,Power
+SBI Contra,INE634S01028,Mankind Pharma,Healthcare,Mid,0.75,Pharmaceuticals & Biotechnology
+SBI Contra,INE775A01035,Samvardhana Motherson International,Automobile and Auto Components,Large,0.71,Auto Components
+SBI Contra,INE716A01013,Whirlpool of India,Consumer Durables,Small,0.68,Consumer Durables
+SBI Contra,INE00H001014,Swiggy,Consumer Services,Mid,0.67,Retailing
+SBI Contra,INE118D01016,Nuvoco Vistas Corporation,Construction Materials,Small,0.64,Cement & Cement Products
+SBI Contra,INE010A01011,Prism Johnson,Construction Materials,Small,0.62,Cement & Cement Products
+SBI Contra,INE158A01026,Hero MotoCorp,Automobile and Auto Components,Mid,0.61,Automobiles
+SBI Contra,INE075A01022,Wipro,Information Technology,Large,0.6,IT - Software
+SBI Contra,INE486A01021,CESC,Power,Small,0.58,Power
+SBI Contra,INE536A01023,Grindwell Norton,Capital Goods,Small,0.55,Industrial Products
+SBI Contra,INE365D01021,Ashiana Housing,Realty,Small,0.54,Realty
+SBI Contra,INE0J1Y01017,Life Insurance Corporation of India,Financial Services,Mid,0.53,Insurance
+SBI Contra,INE930H01031,K.P.R. Mill,Textiles,Mid,0.48,Textiles & Apparels
+SBI Contra,INE326A01037,Lupin,Healthcare,Mid,0.44,Pharmaceuticals & Biotechnology
+SBI Contra,INE584A01023,NMDC,Metals & Mining,Mid,0.41,Minerals & Mining
+SBI Contra,INE012A01025,ACC,Construction Materials,Small,0.4,Cement & Cement Products
+SBI Contra,INE136S01016,Neogen Chemicals,Chemicals,Small,0.37,Chemicals & Petrochemicals
+SBI Contra,INE063P01018,Equitas Small Finance Bank,Financial Services,Small,0.36,Banks
+SBI Contra,INE331A01037,The Ramco Cements,Construction Materials,Small,0.36,Cement & Cement Products
+SBI Contra,INE613A01020,Rallis India,Chemicals,Small,0.36,Fertilizers & Agrochemicals
+SBI Contra,INE127D01025,HDFC Asset Management Company,Financial Services,Large,0.35,Capital Markets
+SBI Contra,INE467B01029,Tata Consultancy Services,Information Technology,Large,0.35,IT - Software
+SBI Contra,INE347G01014,Petronet LNG,Oil Gas & Consumable Fuels,Mid,0.34,Gas
+SBI Contra,INE126A01031,E.I.D. Parry (India),Fast Moving Consumer Goods,Small,0.28,Food Products
+SBI Contra,INE201P01022,G R Infra projects,Construction,Small,0.27,Construction
+SBI Contra,INE398R01022,Syngene International,Healthcare,Small,0.27,Healthcare Services
+SBI Contra,INE131C01011,Disa India,Capital Goods,Small,0.25,Industrial Manufacturing
+SBI Contra,INE022Q01020,Indian Energy Exchange,Financial Services,Small,0.25,Capital Markets
+SBI Contra,INE274C01019,WENDT (India),Capital Goods,Small,0.24,Industrial Products
+SBI Contra,INE325A01013,Timken India,Capital Goods,Small,0.23,Industrial Products
+SBI Contra,INE860A01027,HCL Technologies,Information Technology,Large,0.23,IT - Software
+SBI Contra,INE177A01018,Ingersoll Rand (India),Capital Goods,Small,0.19,Industrial Products
+SBI Contra,INE372A01015,Apar Industries,Capital Goods,Mid,0.18,Electrical Equipment
+SBI Contra,INE058A01010,Sanofi India,Healthcare,Small,0.17,Pharmaceuticals & Biotechnology
+SBI Contra,INE951I01027,V-Guard Industries,Consumer Durables,Small,0.17,Consumer Durables
+SBI Contra,INE575P01011,Star Health and Allied Insurance Company,Financial Services,Small,0.14,Insurance
+SBI Contra,INE406A01037,Aurobindo Pharma,Healthcare,Mid,0.14,Pharmaceuticals & Biotechnology
+SBI Contra,INE084A01016,Bank of India,Financial Services,Mid,0.11,Banks
+SBI Contra,INE079J01017,Gateway Distriparks,Services,Small,0.11,Transport Services
+SBI Contra,INE0FS801015,Motherson Sumi Wiring India,Automobile and Auto Components,Small,0.09,Auto Components
+SBI Contra,INE461C01038,Greenply Industries,Consumer Durables,Small,0.08,Consumer Durables
+SBI Contra,INE449A01011,Automotive Axles,Automobile and Auto Components,Small,0.07,Auto Components
+SBI Contra,INE142Q01026,Sula Vineyards,Fast Moving Consumer Goods,Small,0.06,Beverages
+SBI Contra,INE0BJO01010,Jio Platforms,Telecommunication,Small,0.03,Telecom - Services
+SBI Contra,INE0NNS01018,NMDC Steel,Metals & Mining,Small,0.02,Ferrous Metals

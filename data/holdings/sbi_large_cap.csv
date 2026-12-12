@@ -1,0 +1,56 @@
+fund,isin,stock,sector,mcap,weight,industry
+SBI Large Cap,INE090A01021,ICICI Bank,Financial Services,Large,9.51,Banks
+SBI Large Cap,INE040A01034,HDFC Bank,Financial Services,Large,9.08,Banks
+SBI Large Cap,INE237A01036,Kotak Mahindra Bank,Financial Services,Large,5.08,Banks
+SBI Large Cap,INE018A01030,Larsen & Toubro,Construction,Large,4.69,Construction
+SBI Large Cap,INE361B01024,Divi's Laboratories,Healthcare,Large,4.24,Pharmaceuticals & Biotechnology
+SBI Large Cap,INE062A01020,State Bank of India,Financial Services,Large,3.82,Banks
+SBI Large Cap,INE002A01018,Reliance Industries,Oil Gas & Consumable Fuels,Large,3.68,Petroleum Products
+SBI Large Cap,INE009A01021,Infosys,Information Technology,Large,3.62,IT - Software
+SBI Large Cap,INE775A01035,Samvardhana Motherson International,Automobile and Auto Components,Large,3.61,Auto Components
+SBI Large Cap,INE238A01034,Axis Bank,Financial Services,Large,3.28,Banks
+SBI Large Cap,INE021A01026,Asian Paints,Consumer Durables,Large,3.24,Consumer Durables
+SBI Large Cap,INE795G01014,HDFC Life Insurance Company,Financial Services,Large,2.99,Insurance
+SBI Large Cap,INE1TAE01010,Tata Motors,Capital Goods,Large,2.8,"Agricultural, Commercial & Construction Vehicles"
+SBI Large Cap,INE397D01024,Bharti Airtel,Telecommunication,Large,2.36,Telecom - Services
+SBI Large Cap,INE070A01015,Shree Cement,Construction Materials,Mid,2.13,Cement & Cement Products
+SBI Large Cap,INE669C01036,Tech Mahindra,Information Technology,Large,2.12,IT - Software
+SBI Large Cap,INE121A01024,Cholamandalam Investment and Finance Company,Financial Services,Large,2.04,Finance
+SBI Large Cap,INE192R01011,Avenue Supermarts,Consumer Services,Large,1.91,Retailing
+SBI Large Cap,INE634S01028,Mankind Pharma,Healthcare,Mid,1.91,Pharmaceuticals & Biotechnology
+SBI Large Cap,INE758T01015,Eternal,Consumer Services,Large,1.9,Retailing
+SBI Large Cap,INE044A01036,Sun Pharmaceutical Industries,Healthcare,Large,1.86,Pharmaceuticals & Biotechnology
+SBI Large Cap,INE200M01039,Varun Beverages,Fast Moving Consumer Goods,Large,1.85,Beverages
+SBI Large Cap,INE761H01022,Page Industries,Textiles,Mid,1.67,Textiles & Apparels
+SBI Large Cap,INE646L01027,InterGlobe Aviation,Services,Large,1.59,Transport Services
+SBI Large Cap,INE073K01018,Sona BLW Precision Forgings,Automobile and Auto Components,Small,1.58,Auto Components
+SBI Large Cap,INE423A01024,Adani Enterprises,Metals & Mining,Large,1.32,Metals & Minerals Trading
+SBI Large Cap,INE1CDF01017,Vedanta Aluminium Metal,Metals & Mining,Large,1.13,Non - Ferrous Metals
+SBI Large Cap,INE152A01029,Thermax,Capital Goods,Mid,1.1,Electrical Equipment
+SBI Large Cap,INE346A01027,ICICI Prudential Asset Management Company,Financial Services,Mid,1.02,Capital Markets
+SBI Large Cap,INE0J1Y01017,Life Insurance Corporation of India,Financial Services,Mid,0.9,Insurance
+SBI Large Cap,INE726G01019,ICICI Life Insurance,Financial Services,Mid,0.86,Insurance
+SBI Large Cap,INE513A01022,Schaeffler India,Automobile and Auto Components,Mid,0.83,Auto Components
+SBI Large Cap,INE765G01017,ICICI Lombard General Insurance Company,Financial Services,Mid,0.76,Insurance
+SBI Large Cap,INE481G01011,UltraTech Cement,Construction Materials,Large,0.76,Cement & Cement Products
+SBI Large Cap,INE030A01027,Hindustan Unilever,Fast Moving Consumer Goods,Large,0.74,Diversified FMCG
+SBI Large Cap,INE019A01038,JSW Steel,Metals & Mining,Large,0.71,Ferrous Metals
+SBI Large Cap,INE742F01042,Adani Ports and Special Economic Zone,Services,Large,0.64,Transport Infrastructure
+SBI Large Cap,INE603J01030,PI Industries,Chemicals,Mid,0.64,Fertilizers & Agrochemicals
+SBI Large Cap,INE02RE01045,Brainbees Solutions,Consumer Services,Small,0.59,Retailing
+SBI Large Cap,INE931S01010,Adani Energy Solutions,Power,Large,0.57,Power
+SBI Large Cap,INE066A01021,Eicher Motors,Automobile and Auto Components,Large,0.56,Automobiles
+SBI Large Cap,INE081A01020,Tata Steel,Metals & Mining,Large,0.53,Ferrous Metals
+SBI Large Cap,INE0FS801015,Motherson Sumi Wiring India,Automobile and Auto Components,Small,0.48,Auto Components
+SBI Large Cap,INE121J01017,Indus Towers,Telecommunication,Mid,0.42,Telecom - Services
+SBI Large Cap,INE2J8701016,SKF India (Industrial),Capital Goods,Small,0.34,Industrial Products
+SBI Large Cap,INE00H001014,Swiggy,Consumer Services,Mid,0.34,Retailing
+SBI Large Cap,INE813H01021,Torrent Power,Power,Mid,0.23,Power
+SBI Large Cap,INE811K01011,Prestige Estates Projects,Realty,Mid,0.21,Realty
+SBI Large Cap,INE640A01023,SKF India,Automobile and Auto Components,Small,0.19,Auto Components
+SBI Large Cap,INE059A01026,Cipla,Healthcare,Large,0.18,Pharmaceuticals & Biotechnology
+SBI Large Cap,INE154A01025,ITC,Fast Moving Consumer Goods,Large,0.14,Diversified FMCG
+SBI Large Cap,INE216A01030,Britannia Industries,Fast Moving Consumer Goods,Large,0.07,Food Products
+SBI Large Cap,INE694L01019,Vedanta Power,Power,Small,0.06,Power
+SBI Large Cap,INE704J01044,Vedanta Oil and Gas,Oil Gas & Consumable Fuels,Small,0.02,Oil
+SBI Large Cap,INE1CLE01013,Vedanta Iron and Steel,Metals & Mining,Small,0.01,Ferrous Metals

@@ -1,0 +1,67 @@
+fund,isin,stock,sector,mcap,weight,industry
+Nippon India Large Cap,INE040A01034,HDFC Bank,Financial Services,Large,9.83,Banks
+Nippon India Large Cap,INE090A01021,ICICI Bank,Financial Services,Large,6.26,Banks
+Nippon India Large Cap,INE238A01034,Axis Bank,Financial Services,Large,5.49,Banks
+Nippon India Large Cap,INE002A01018,Reliance Industries,Oil Gas & Consumable Fuels,Large,4.54,Petroleum Products
+Nippon India Large Cap,INE154A01025,ITC,Fast Moving Consumer Goods,Large,3.95,Diversified FMCG
+Nippon India Large Cap,INE062A01020,State Bank of India,Financial Services,Large,3.95,Banks
+Nippon India Large Cap,INE296A01032,Bajaj Finance,Financial Services,Large,3.74,Finance
+Nippon India Large Cap,INE018A01030,Larsen & Toubro,Construction,Large,3.65,Construction
+Nippon India Large Cap,INE009A01021,Infosys,Information Technology,Large,3.47,IT - Software
+Nippon India Large Cap,INE467B01029,Tata Consultancy Services,Information Technology,Large,3.25,IT - Software
+Nippon India Large Cap,INE030A01027,Hindustan Unilever,Fast Moving Consumer Goods,Large,2.9,Diversified FMCG
+Nippon India Large Cap,INE101A01026,Mahindra & Mahindra,Automobile and Auto Components,Large,2.56,Automobiles
+Nippon India Large Cap,INE237A01036,Kotak Mahindra Bank,Financial Services,Large,2.5,Banks
+Nippon India Large Cap,INE192R01011,Avenue Supermarts,Consumer Services,Large,2.44,Retailing
+Nippon India Large Cap,INE758T01015,Eternal,Consumer Services,Large,2.15,Retailing
+Nippon India Large Cap,INE044A01036,Sun Pharmaceutical Industries,Healthcare,Large,2.05,Pharmaceuticals & Biotechnology
+Nippon India Large Cap,INE775A01035,Samvardhana Motherson International,Automobile and Auto Components,Large,1.81,Auto Components
+Nippon India Large Cap,INE733E01010,NTPC,Power,Large,1.7,Power
+Nippon India Large Cap,INE361B01024,Divi's Laboratories,Healthcare,Large,1.54,Pharmaceuticals & Biotechnology
+Nippon India Large Cap,INE849A01020,Trent,Consumer Services,Large,1.36,Retailing
+Nippon India Large Cap,INE795G01014,HDFC Life Insurance Company,Financial Services,Large,1.32,Insurance
+Nippon India Large Cap,INE200A01026,GE Vernova T&D India,Capital Goods,Mid,1.18,Electrical Equipment
+Nippon India Large Cap,INE245A01021,Tata Power Co.,Power,Large,1.1,Power
+Nippon India Large Cap,INE123W01016,SBI Life Insurance Company,Financial Services,Large,1.07,Insurance
+Nippon India Large Cap,INE059A01026,Cipla,Healthcare,Large,1.0,Pharmaceuticals & Biotechnology
+Nippon India Large Cap,INE860A01027,HCL Technologies,Information Technology,Large,0.94,IT - Software
+Nippon India Large Cap,INE585B01010,Maruti Suzuki India,Automobile and Auto Components,Large,0.94,Automobiles
+Nippon India Large Cap,INE669C01036,Tech Mahindra,Information Technology,Large,0.93,IT - Software
+Nippon India Large Cap,INE089A01031,Dr. Reddy's Laboratories,Healthcare,Large,0.92,Pharmaceuticals & Biotechnology
+Nippon India Large Cap,INE117A01022,ABB India,Capital Goods,Large,0.9,Electrical Equipment
+Nippon India Large Cap,INE634S01028,Mankind Pharma,Healthcare,Mid,0.9,Pharmaceuticals & Biotechnology
+Nippon India Large Cap,INE917I01010,Bajaj Auto,Automobile and Auto Components,Large,0.89,Automobiles
+Nippon India Large Cap,INE070A01015,Shree Cement,Construction Materials,Mid,0.89,Cement & Cement Products
+Nippon India Large Cap,INE121A01024,Cholamandalam Investment and Finance Company,Financial Services,Large,0.87,Finance
+Nippon India Large Cap,INE192A01025,Tata Consumer Products,Fast Moving Consumer Goods,Large,0.85,Agricultural Food & other Products
+Nippon India Large Cap,INE102D01028,Godrej Consumer Products,Fast Moving Consumer Goods,Large,0.82,Personal Products
+Nippon India Large Cap,INE0VDM01015,Meesho,Consumer Services,Mid,0.8,Retailing
+Nippon India Large Cap,INE427F01016,Chalet Hotels,Consumer Services,Small,0.73,Leisure Services
+Nippon India Large Cap,INE326A01037,Lupin,Healthcare,Mid,0.71,Pharmaceuticals & Biotechnology
+Nippon India Large Cap,INE00H001014,Swiggy,Consumer Services,Mid,0.69,Retailing
+Nippon India Large Cap,INE066F01020,Hindustan Aeronautics,Capital Goods,Large,0.68,Aerospace & Defense
+Nippon India Large Cap,INE797F01020,Jubilant Foodworks,Consumer Services,Mid,0.65,Leisure Services
+Nippon India Large Cap,INE854D01024,United Spirits,Fast Moving Consumer Goods,Mid,0.64,Beverages
+Nippon India Large Cap,INE003A01024,Siemens,Capital Goods,Large,0.62,Electrical Equipment
+Nippon India Large Cap,INE01EA01019,Vishal Mega Mart,Consumer Services,Mid,0.59,Retailing
+Nippon India Large Cap,INE1NPP01017,Siemens Energy India,Capital Goods,Large,0.59,Electrical Equipment
+Nippon India Large Cap,INE686F01025,United Breweries,Fast Moving Consumer Goods,Mid,0.58,Beverages
+Nippon India Large Cap,INE053A01029,Indian Hotels Co.,Consumer Services,Mid,0.57,Leisure Services
+Nippon India Large Cap,INE0ONG01011,NTPC Green Energy,Power,Mid,0.53,Power
+Nippon India Large Cap,INE322A01010,Gillette India,Fast Moving Consumer Goods,Small,0.53,Personal Products
+Nippon India Large Cap,INE1CDF01017,Vedanta Aluminium Metal,Metals & Mining,Large,0.51,Non - Ferrous Metals
+Nippon India Large Cap,INE935N01020,Dixon Technologies (India),Consumer Durables,Mid,0.5,Consumer Durables
+Nippon India Large Cap,INE417T01026,PB Fintech,Financial Services,Mid,0.5,Financial Technology (Fintech)
+Nippon India Large Cap,INE259A01022,Colgate Palmolive (India),Fast Moving Consumer Goods,Mid,0.49,Personal Products
+Nippon India Large Cap,INE200M01039,Varun Beverages,Fast Moving Consumer Goods,Large,0.44,Beverages
+Nippon India Large Cap,INE018E01016,SBI Cards and Payment Services,Financial Services,Mid,0.42,Finance
+Nippon India Large Cap,INE324D01010,LG Electronics India,Consumer Durables,Mid,0.42,Consumer Durables
+Nippon India Large Cap,INE230A01023,EIH,Consumer Services,Small,0.37,Leisure Services
+Nippon India Large Cap,INE872J01023,Devyani International,Consumer Services,Small,0.35,Leisure Services
+Nippon India Large Cap,INE016A01026,Dabur India,Fast Moving Consumer Goods,Mid,0.34,Personal Products
+Nippon India Large Cap,INE692A01016,Union Bank of India,Financial Services,Large,0.32,Banks
+Nippon India Large Cap,INE0BJO01010,Jio Platforms,Telecommunication,Small,0.28,Telecom - Services
+Nippon India Large Cap,INE180A01020,Max Financial Services,Financial Services,Mid,0.26,Insurance
+Nippon India Large Cap,INE473A01011,Linde India,Chemicals,Mid,0.25,Chemicals & Petrochemicals
+Nippon India Large Cap,INE191H01014,PVR INOX,Media Entertainment & Publication,Small,0.23,Entertainment
+Nippon India Large Cap,INE721I01024,National Stock Exchange Of India,Financial Services,Small,0.15,Capital Markets

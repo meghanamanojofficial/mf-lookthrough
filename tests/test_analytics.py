@@ -26,3 +26,12 @@ def test_beta_of_benchmark_is_one():
     n = demo.make_navs(); b = [c for c in n if c.startswith("Bench")][0]
     r = A.risk_table(n[[b]], b)
     assert r.loc[b, "Beta"] == pytest.approx(1.0) and r.loc[b, "Tracking error %"] == pytest.approx(0, abs=1e-9)
+
+
+def test_exposure_merges_same_isin_with_different_names():
+    h = pd.DataFrame({
+        "fund": ["A", "B"], "isin": ["INE040A01034"] * 2, "stock": ["HDFC Bank Ltd.", "HDFC Bank Limited"],
+        "sector": ["Financial Services"] * 2, "mcap": ["Large"] * 2, "weight": [10.0, 5.0],
+    })
+    e = A.combined_exposure(h, {"A": 100, "B": 100})
+    assert len(e) == 1 and e.loc[0, "n_funds"] == 2 and e.loc[0, "pct_of_portfolio"] == pytest.approx(100)

@@ -1,0 +1,51 @@
+fund,isin,stock,sector,mcap,weight,industry
+Nippon India Index Nifty 50,INE040A01034,HDFC Bank,Financial Services,Large,11.09,Banks
+Nippon India Index Nifty 50,INE090A01021,ICICI Bank,Financial Services,Large,10.0,Banks
+Nippon India Index Nifty 50,INE002A01018,Reliance Industries,Oil Gas & Consumable Fuels,Large,7.66,Petroleum Products
+Nippon India Index Nifty 50,INE397D01024,Bharti Airtel,Telecommunication,Large,5.4,Telecom - Services
+Nippon India Index Nifty 50,INE018A01030,Larsen & Toubro,Construction,Large,4.07,Construction
+Nippon India Index Nifty 50,INE062A01020,State Bank of India,Financial Services,Large,3.98,Banks
+Nippon India Index Nifty 50,INE009A01021,Infosys,Information Technology,Large,3.46,IT - Software
+Nippon India Index Nifty 50,INE238A01034,Axis Bank,Financial Services,Large,3.31,Banks
+Nippon India Index Nifty 50,INE237A01036,Kotak Mahindra Bank,Financial Services,Large,3.12,Banks
+Nippon India Index Nifty 50,INE101A01026,Mahindra & Mahindra,Automobile and Auto Components,Large,2.59,Automobiles
+Nippon India Index Nifty 50,INE154A01025,ITC,Fast Moving Consumer Goods,Large,2.48,Diversified FMCG
+Nippon India Index Nifty 50,INE296A01032,Bajaj Finance,Financial Services,Large,2.48,Finance
+Nippon India Index Nifty 50,INE758T01015,Eternal,Consumer Services,Large,2.29,Retailing
+Nippon India Index Nifty 50,INE467B01029,Tata Consultancy Services,Information Technology,Large,2.2,IT - Software
+Nippon India Index Nifty 50,INE044A01036,Sun Pharmaceutical Industries,Healthcare,Large,1.73,Pharmaceuticals & Biotechnology
+Nippon India Index Nifty 50,INE280A01028,Titan Company,Consumer Durables,Large,1.61,Consumer Durables
+Nippon India Index Nifty 50,INE030A01027,Hindustan Unilever,Fast Moving Consumer Goods,Large,1.58,Diversified FMCG
+Nippon India Index Nifty 50,INE585B01010,Maruti Suzuki India,Automobile and Auto Components,Large,1.49,Automobiles
+Nippon India Index Nifty 50,INE118H01025,BSE,Financial Services,Large,1.37,Capital Markets
+Nippon India Index Nifty 50,INE733E01010,NTPC,Power,Large,1.32,Power
+Nippon India Index Nifty 50,INE481G01011,UltraTech Cement,Construction Materials,Large,1.26,Cement & Cement Products
+Nippon India Index Nifty 50,INE860A01027,HCL Technologies,Information Technology,Large,1.25,IT - Software
+Nippon India Index Nifty 50,INE263A01024,Bharat Electronics,Capital Goods,Large,1.22,Aerospace & Defense
+Nippon India Index Nifty 50,INE742F01042,Adani Ports and Special Economic Zone,Services,Large,1.2,Transport Infrastructure
+Nippon India Index Nifty 50,INE081A01020,Tata Steel,Metals & Mining,Large,1.14,Ferrous Metals
+Nippon India Index Nifty 50,INE038A01020,Hindalco Industries,Metals & Mining,Large,1.11,Non - Ferrous Metals
+Nippon India Index Nifty 50,INE721A01047,Shriram Finance,Financial Services,Large,1.09,Finance
+Nippon India Index Nifty 50,INE646L01027,InterGlobe Aviation,Services,Large,1.06,Transport Services
+Nippon India Index Nifty 50,INE019A01038,JSW Steel,Metals & Mining,Large,1.06,Ferrous Metals
+Nippon India Index Nifty 50,INE752E01010,Power Grid Corporation of India,Power,Large,1.05,Power
+Nippon India Index Nifty 50,INE047A01021,Grasim Industries,Construction Materials,Large,1.01,Cement & Cement Products
+Nippon India Index Nifty 50,INE669C01036,Tech Mahindra,Information Technology,Large,1.0,IT - Software
+Nippon India Index Nifty 50,INE021A01026,Asian Paints,Consumer Durables,Large,0.95,Consumer Durables
+Nippon India Index Nifty 50,INE917I01010,Bajaj Auto,Automobile and Auto Components,Large,0.95,Automobiles
+Nippon India Index Nifty 50,INE066A01021,Eicher Motors,Automobile and Auto Components,Large,0.92,Automobiles
+Nippon India Index Nifty 50,INE918I01026,Bajaj Finserv,Financial Services,Large,0.91,Finance
+Nippon India Index Nifty 50,INE849A01020,Trent,Consumer Services,Large,0.91,Retailing
+Nippon India Index Nifty 50,INE239A01024,Nestle India,Fast Moving Consumer Goods,Large,0.79,Food Products
+Nippon India Index Nifty 50,INE522F01014,Coal India,Oil Gas & Consumable Fuels,Large,0.78,Consumable Fuels
+Nippon India Index Nifty 50,INE437A01024,Apollo Hospitals Enterprise,Healthcare,Large,0.77,Healthcare Services
+Nippon India Index Nifty 50,INE423A01024,Adani Enterprises,Metals & Mining,Large,0.74,Metals & Minerals Trading
+Nippon India Index Nifty 50,INE213A01029,Oil & Natural Gas Corporation,Oil Gas & Consumable Fuels,Large,0.72,Oil
+Nippon India Index Nifty 50,INE123W01016,SBI Life Insurance Company,Financial Services,Large,0.7,Insurance
+Nippon India Index Nifty 50,INE089A01031,Dr. Reddy's Laboratories,Healthcare,Large,0.69,Pharmaceuticals & Biotechnology
+Nippon India Index Nifty 50,INE059A01026,Cipla,Healthcare,Large,0.68,Pharmaceuticals & Biotechnology
+Nippon India Index Nifty 50,INE027H01010,Max Healthcare Institute,Healthcare,Large,0.65,Healthcare Services
+Nippon India Index Nifty 50,INE758E01017,Jio Financial Services,Financial Services,Large,0.61,Finance
+Nippon India Index Nifty 50,INE192A01025,Tata Consumer Products,Fast Moving Consumer Goods,Large,0.6,Agricultural Food & other Products
+Nippon India Index Nifty 50,INE795G01014,HDFC Life Insurance Company,Financial Services,Large,0.53,Insurance
+Nippon India Index Nifty 50,INE155A01022,Tata Motors Passenger Vehicles,Automobile and Auto Components,Large,0.45,Automobiles

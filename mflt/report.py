@@ -30,7 +30,7 @@ def rule_based_commentary(f: dict) -> str:
     out = []
     c = f["concentration"]
     out.append(
-        f"- {f['n_funds']} funds hold only {c['n_unique_stocks']} unique stocks; effective number of stocks "
+        f"- {f['n_funds']} funds hold {c['n_unique_stocks']} unique stocks, but the effective number of stocks "
         f"is {c['hhi_effective_n']}. Top 10 stocks are {c['top10_pct']}% of the portfolio."
     )
     out.append(f"- {c['stocks_in_3plus_funds']} stocks are held by 3 or more funds (hidden duplication).")

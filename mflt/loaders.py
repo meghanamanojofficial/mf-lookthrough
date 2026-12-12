@@ -1,11 +1,14 @@
 """Data loaders.
 
-Live sources (run these on your own machine / any host with internet):
+Live sources (scripts/fetch_data.py downloads them all and caches them under data/):
   * NAV history  -> https://api.mfapi.in/mf/<scheme_code>   (free, AMFI-based)
-  * Benchmark    -> a TRI CSV (NSE/BSE index site) or yfinance symbol, e.g. ^NSEI
-  * Holdings     -> monthly portfolio disclosures published by each AMC (xlsx/pdf).
-                    These have no common format, so `extract_holdings_with_ai` uses an LLM
-                    to turn the messy sheet into the standard schema.
+  * Benchmark    -> Nifty 50 Total Return Index from niftyindices.com (NSE Indices);
+                    a yfinance price symbol such as ^NSEI is kept as a fallback only
+  * Holdings     -> monthly portfolio disclosures published by each AMC (xlsx).
+                    SEBI-format sheets are parsed by mflt.disclosure; for anything odd,
+                    `extract_holdings_with_ai` uses an LLM to map the sheet to the schema.
+
+run.py reads only the cached CSVs, so a report can be rebuilt offline and reproduced exactly.
 """
 from __future__ import annotations
 
@@ -35,6 +38,35 @@ def load_navs(codes: dict[str, int | str]) -> pd.DataFrame:
     """codes = {"Display name": scheme_code}"""
     cols = {name: load_nav_mfapi(c) for name, c in codes.items()}
     return pd.DataFrame(cols).sort_index().ffill()
+
+
+def save_series(s: pd.Series, path: str) -> None:
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    s.rename_axis("date").rename("value").to_csv(path)
+
+
+def load_series_csv(path: str, name: str) -> pd.Series:
+    s = pd.read_csv(path, parse_dates=["date"], index_col="date")["value"]
+    return s.sort_index().rename(name)
+
+
+def load_nifty_tri(index: str = "NIFTY 50", start: str = "2015-01-01", end: str | None = None) -> pd.Series:
+    """Total Return Index history from NSE Indices (niftyindices.com)."""
+    import requests
+
+    fmt = lambda d: pd.Timestamp(d).strftime("%d-%b-%Y")
+    cinfo = f"{{'name':'{index}','startDate':'{fmt(start)}','endDate':'{fmt(end or pd.Timestamp.today())}','indexName':'{index}'}}"
+    r = requests.post(
+        "https://www.niftyindices.com/BackPage/getTotalReturnIndexString",
+        json={"cinfo": cinfo},
+        headers={"User-Agent": "Mozilla/5.0", "Referer": "https://www.niftyindices.com/reports/historical-data"},
+        timeout=120,
+    )
+    r.raise_for_status()
+    j = r.json()
+    rows = json.loads(j["d"]) if isinstance(j, dict) else j
+    s = pd.Series({pd.to_datetime(x["Date"], format="%d %b %Y"): float(x["TotalReturnsIndex"]) for x in rows})
+    return s.sort_index().rename(f"{index} TRI")
 
 
 def load_benchmark_yf(symbol: str = "^NSEI", start: str | None = None) -> pd.Series:

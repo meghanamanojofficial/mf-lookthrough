@@ -1,0 +1,63 @@
+{
+  "_note": "Illustrative 10-fund retail portfolio (Direct Growth plans). Amounts/SIPs are example sizes; NAVs, index and holdings are real public data fetched by scripts/fetch_data.py.",
+  "start": "2022-01-01",
+  "holdings_as_of": "2026-11-30",
+  "benchmark": {"index": "NIFTY 50", "label": "Nifty 50 TRI (NSE Indices)", "csv": "data/benchmark/nifty50_tri.csv"},
+  "reference": {
+    "nifty100": "data/reference/ind_nifty100list.csv",
+    "midcap150": "data/reference/ind_niftymidcap150list.csv",
+    "nifty500": "data/reference/ind_nifty500list.csv"
+  },
+  "funds": {
+    "Parag Parikh Flexi Cap": {
+      "scheme_code": 122639, "amount": 500000, "monthly_sip": 10000,
+      "holdings_csv": "data/holdings/parag_parikh_flexi_cap.csv",
+      "source": {"url": "https://amc.ppfas.com/downloads/portfolio-disclosure/2026/PPFCF_PPFAS_Monthly_Portfolio_Report_November_30_2026.xlsx", "file": "data/raw/ppfas_ppfcf_2026-11.xlsx", "sheet": "PPFCF"}
+    },
+    "Mirae Asset Large Cap": {
+      "scheme_code": 118825, "amount": 400000, "monthly_sip": 8000,
+      "holdings_csv": "data/holdings/mirae_asset_large_cap.csv",
+      "source": {"url": "https://www.miraeassetmf.co.in/docs/default-source/portfolios/miiof_nov2026.xlsx", "file": "data/raw/mirae_miiof_2026-11.xlsx", "sheet": 0}
+    },
+    "Mirae Asset Large & Midcap": {
+      "scheme_code": 118834, "amount": 350000, "monthly_sip": 7000,
+      "holdings_csv": "data/holdings/mirae_asset_large_midcap.csv",
+      "source": {"url": "https://www.miraeassetmf.co.in/docs/default-source/portfolios/maebf_nov2026.xlsx", "file": "data/raw/mirae_maebf_2026-11.xlsx", "sheet": 0}
+    },
+    "SBI Large Cap": {
+      "scheme_code": 119598, "amount": 300000, "monthly_sip": 6000,
+      "holdings_csv": "data/holdings/sbi_large_cap.csv",
+      "source": {"url": "https://www.sbimf.com/docs/default-source/scheme-portfolios/all-schemes-monthly-portfolio---as-on-30th-november-2026178a56e5-b4b8-4f5f-9e4d-94d0d77aaa7c.xlsx?sfvrsn=1891a80e_2", "file": "data/raw/sbi_all_schemes_2026-11.xlsx", "sheet": "SBLUECHIP"}
+    },
+    "SBI Contra": {
+      "scheme_code": 119835, "amount": 250000, "monthly_sip": 5000,
+      "holdings_csv": "data/holdings/sbi_contra.csv",
+      "source": {"url": "https://www.sbimf.com/docs/default-source/scheme-portfolios/all-schemes-monthly-portfolio---as-on-30th-november-2026178a56e5-b4b8-4f5f-9e4d-94d0d77aaa7c.xlsx?sfvrsn=1891a80e_2", "file": "data/raw/sbi_all_schemes_2026-11.xlsx", "sheet": "SCF"}
+    },
+    "SBI Small Cap": {
+      "scheme_code": 125497, "amount": 200000, "monthly_sip": 5000,
+      "holdings_csv": "data/holdings/sbi_small_cap.csv",
+      "source": {"url": "https://www.sbimf.com/docs/default-source/scheme-portfolios/all-schemes-monthly-portfolio---as-on-30th-november-2026178a56e5-b4b8-4f5f-9e4d-94d0d77aaa7c.xlsx?sfvrsn=1891a80e_2", "file": "data/raw/sbi_all_schemes_2026-11.xlsx", "sheet": "SSCF"}
+    },
+    "Nippon India Large Cap": {
+      "scheme_code": 118632, "amount": 300000, "monthly_sip": 6000,
+      "holdings_csv": "data/holdings/nippon_india_large_cap.csv",
+      "source": {"url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/NIMF-MONTHLY-PORTFOLIO-30-Nov-26.xls", "file": "data/raw/nippon_all_schemes_2026-11.xlsx", "sheet": "EA"}
+    },
+    "Nippon India Growth Mid Cap": {
+      "scheme_code": 118668, "amount": 250000, "monthly_sip": 6000,
+      "holdings_csv": "data/holdings/nippon_india_growth_mid_cap.csv",
+      "source": {"url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/NIMF-MONTHLY-PORTFOLIO-30-Nov-26.xls", "file": "data/raw/nippon_all_schemes_2026-11.xlsx", "sheet": "GF"}
+    },
+    "Nippon India Small Cap": {
+      "scheme_code": 118778, "amount": 200000, "monthly_sip": 5000,
+      "holdings_csv": "data/holdings/nippon_india_small_cap.csv",
+      "source": {"url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/NIMF-MONTHLY-PORTFOLIO-30-Nov-26.xls", "file": "data/raw/nippon_all_schemes_2026-11.xlsx", "sheet": "SC"}
+    },
+    "Nippon India Index Nifty 50": {
+      "scheme_code": 118741, "amount": 500000, "monthly_sip": 12000,
+      "holdings_csv": "data/holdings/nippon_india_index_nifty_50.csv",
+      "source": {"url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/NIMF-MONTHLY-PORTFOLIO-30-Nov-26.xls", "file": "data/raw/nippon_all_schemes_2026-11.xlsx", "sheet": "NF"}
+    }
+  }
+}
